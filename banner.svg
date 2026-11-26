@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs><radialGradient id="g" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#3a2f12"/><stop offset="1" stop-color="#0a0a0f"/></radialGradient></defs>
+<rect width="1600" height="420" fill="url(#g)"/>
+<line x1="560" y1="60" x2="1040" y2="60" stroke="#c9a84c" stroke-width="3"/>
+<line x1="560" y1="360" x2="1040" y2="360" stroke="#c9a84c" stroke-width="3"/>
+<text x="800" y="185" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="88" fill="#e8d8a0">ELSAYED MOHAMED</text>
+<text x="800" y="250" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="34" fill="#cfcfd8">Founder &amp; Builder of Delwaqty  |  Egypt</text>
+<text x="800" y="315" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="30" fill="#c9a84c">Flutter  |  Supabase  |  CI/CD  |  Super-App Platforms</text>
+</svg>
