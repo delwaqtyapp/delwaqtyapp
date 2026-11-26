@@ -2,6 +2,8 @@
 
 <img src="banner.svg" alt="Elsayed Mohamed" width="100%"/>
 
+<img src="avatar.svg" alt="Elsayed Mohamed" width="150"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9A84C&center=true&vCenter=true&width=950&lines=Building+Delwaqty%2C+an+Egyptian+super-app;Flutter+%7C+Supabase+%7C+GitHub+Actions;Shipping+4+apps+from+one+monorepo" alt="typing"/>
 
 <br/>
